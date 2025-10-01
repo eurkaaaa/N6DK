@@ -1,0 +1,10 @@
+21:29:59 **** Incremental Build of configuration Debug for project STM32N6DK-CAM2_FSBL ****
+make -j8 all 
+arm-none-eabi-size  STM32N6DK-CAM2_FSBL.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 114952	    324	   8772	 124048	  1e490	STM32N6DK-CAM2_FSBL.elf
+Finished building: default.size.stdout
+ 
+
+21:30:00 Build Finished. 0 errors, 0 warnings. (took 372ms)
+
